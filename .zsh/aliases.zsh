@@ -16,9 +16,12 @@ function cpagts() {
     cp -v ~/AGTS.md ~/.fx/AGENTS.md
 }
 
-# Lazygit and Lazydocker alias
-alias lzg="lazygit"
-alias lzd="lazydocker"
+# Copy globals skills to various locations
+function cpas() {
+    cp -vr ~/.agents/skills ~/.pi/agents/
+    cp -vr ~/.agents/skills ~/.config/opencode/
+    cp -vr ~/.agents/skills ~/.fx/
+}
 
 # OpenCode aliases
 alias oc="opencode"
@@ -26,6 +29,10 @@ alias ocm="opencode mini"
 alias ocs="opencode service status"
 alias ocsu="opencode service start"
 alias ocsd="opencode service stop"
+
+# Lazygit and Lazydocker alias
+alias lzg="lazygit"
+alias lzd="lazydocker"
 
 # Aliases for file operations
 alias rm="rm -v"
