@@ -5,6 +5,7 @@ tap "jstkdng/programs", trusted: true
 tap "libsql/sqld", trusted: true
 tap "nikitabobko/tap", trusted: true
 tap "sst/tap", "https://github.com/anomalyco/homebrew-tap.git", trusted: true
+tap "tinygo-org/tools", trusted: true
 tap "tursodatabase/tap", trusted: true
 # Command-line interface for SQLite
 brew "sqlite"
@@ -44,12 +45,18 @@ brew "gh"
 brew "git"
 # Open source programming language to build simple/reliable/efficient software
 brew "go"
+# Go formatter that additionally inserts import statements
+brew "goimports"
 # Fast linters runner for Go
 brew "golangci-lint"
 # Go Language's command-line interface for database migrations
 brew "goose"
+# Language server for the Go language
+brew "gopls"
 # Golang security checker
 brew "gosec"
+# Database client and tools for the Go vulnerability database
+brew "govulncheck"
 # Post-modern modal text editor
 brew "helix"
 # Agent multiplexer that lives in your terminal
@@ -148,12 +155,14 @@ brew "zoxide"
 brew "zsh-fast-syntax-highlighting"
 # OpenCode V2 - the AI coding agent for the terminal
 brew "anomalyco/tap/opencode-v2", trusted: true
+# TinyGo is a Go compiler for small places. Microcontrollers, WebAssembly, and command-line tools. Based on LLVM.
+brew "tinygo-org/tools/tinygo"
 brew "tursodatabase/tap/turso"
 # Image editing and design software
 cask "affinity"
 # Application uninstaller
 cask "appcleaner"
-# Desktop password and login vault
+# Open source desktop password manager with encrypted vault and autofilling
 cask "bitwarden"
 # Send any size file between devices
 cask "blip"
@@ -169,8 +178,11 @@ cask "displaylink"
 cask "docker-desktop"
 # Emulator to play GameCube and Wii games
 cask "dolphin"
+# Iosevka patched with Nerd Fonts developer icons
 cask "font-iosevka-nerd-font"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Icon-only font providing Nerd Fonts symbols for terminal fallback
 cask "font-symbols-only-nerd-font"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
@@ -194,6 +206,8 @@ cask "pgadmin4"
 cask "raycast"
 # Music streaming service
 cask "spotify"
+# Multimedia player
+cask "vlc"
 # Desktop client for Webull Financial LLC
 cask "webull"
 # Wine wrapper built with SwiftUI
@@ -204,10 +218,3 @@ cask "windows-app"
 cask "zed@preview"
 go "github.com/bootdotdev/bootdev"
 go "github.com/go-delve/delve/cmd/dlv"
-go "graphics.gd/cmd/gd"
-go "golang.org/x/tools/cmd/goimports"
-go "github.com/golangci/golangci-lint/v2/cmd/golangci-lint"
-go "golang.org/x/tools/gopls"
-go "github.com/maaslalani/sheets"
-go "solod.dev/cmd/so"
-go "honnef.co/go/tools/cmd/staticcheck"
