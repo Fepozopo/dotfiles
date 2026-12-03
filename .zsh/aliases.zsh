@@ -26,7 +26,7 @@ function cpas() {
 # OpenCode aliases
 alias oc="opencode"
 alias ocm="opencode mini"
-alias ocs="opencode service status"
+alias ocss="opencode service status"
 alias ocsu="opencode service start"
 alias ocsd="opencode service stop"
 
