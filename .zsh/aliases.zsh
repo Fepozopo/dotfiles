@@ -37,7 +37,9 @@ alias lzd="lazydocker"
 # Caffenate aliases
 alias caf="caffeinate"
 alias cafi="caffeinate -i"
-alias pgcaf="pgrep caffeinate"
+alias cafb="caffeinate -i &"
+alias pcaf="pgrep caffeinate"
+alias kcaf="killall caffeinate"
 
 # Aliases for file operations
 alias rm="rm -v"
