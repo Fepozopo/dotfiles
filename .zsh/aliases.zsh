@@ -30,9 +30,14 @@ alias ocss="opencode service status"
 alias ocsu="opencode service start"
 alias ocsd="opencode service stop"
 
-# Lazygit and Lazydocker alias
+# Lazygit and Lazydocker aliases
 alias lzg="lazygit"
 alias lzd="lazydocker"
+
+# Caffenate aliases
+alias caf="caffeinate"
+alias cafi="caffeinate -i"
+alias pgcaf="pgrep caffeinate"
 
 # Aliases for file operations
 alias rm="rm -v"
