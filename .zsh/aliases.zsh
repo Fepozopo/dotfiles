@@ -7,6 +7,7 @@ alias dfpom="/usr/bin/git --git-dir=$HOME/.dotfiles --work-tree=$HOME push origi
 
 # General aliases
 alias src="source ~/.zshrc"
+alias pgx="pgrep -x"
 
 # Copy AGENTS.md to various locations
 function cpagts() {
@@ -35,11 +36,13 @@ alias lzg="lazygit"
 alias lzd="lazydocker"
 
 # Caffenate aliases
-alias caf="caffeinate"
-alias cafi="caffeinate -i"
+alias caf="caffeinate -i"
 alias cafb="caffeinate -i &"
-alias pcaf="pgrep caffeinate"
-alias kcaf="killall caffeinate"
+alias cafs="pgrep -x caffeinate"
+alias decaf="killall caffeinate"
+function cafw() {
+    caffeinate -iw "$(pgrep -nx "${1}")" &
+}
 
 # Aliases for file operations
 alias rm="rm -v"
