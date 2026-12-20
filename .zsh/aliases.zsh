@@ -75,18 +75,13 @@ function cdtmp() {
     cd "${TMPDIR}"
 }
 
-# Alias to make it easier to create/activate/deactivate a Python virtual environment
-alias venv-i="python3 -m venv venv"
-alias venv-a="source venv/bin/activate"
-alias venv-d="deactivate"
-
 # Alias to simplify use of Python UV
-function uv-i() {
+function uvi() {
 	uv init
 	uv venv
 }
-alias uv-a="source .venv/bin/activate"
-alias uv-d="deactivate"
+alias uva="source .venv/bin/activate"
+alias uvd="deactivate"
 
 # Alias for common git commands
 function gfs() {
