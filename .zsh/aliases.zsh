@@ -44,6 +44,10 @@ function cafw() {
     caffeinate -iw "$(pgrep -nx "${1}")" &
 }
 
+# Aliases for clipboard operations
+alias pbc="pbcopy"
+alias prp="realpath"
+
 # Aliases for file operations
 alias rm="rm -v"
 alias rmr="rm -vr"
