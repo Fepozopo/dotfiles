@@ -46,7 +46,7 @@ function cafw() {
 
 # Aliases for clipboard operations
 alias pbc="pbcopy"
-alias prp="realpath"
+alias rp="realpath"
 
 # Aliases for file operations
 alias rm="rm -v"
