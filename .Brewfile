@@ -23,6 +23,8 @@ brew "btop"
 brew "chafa"
 # Official CLI for the Cloudflare API and developer platform
 brew "cloudflare-cli"
+# Cloudflare Tunnel client (formerly Argo Tunnel)
+brew "cloudflared"
 # Cross-platform make
 brew "cmake"
 # Like neofetch, but much faster because written mostly in C
