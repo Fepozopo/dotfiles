@@ -21,6 +21,8 @@ brew "bitwarden-cli"
 brew "btop"
 # Versatile and fast Unicode/ASCII/ANSI graphics renderer
 brew "chafa"
+# Official CLI for the Cloudflare API and developer platform
+brew "cloudflare-cli"
 # Cross-platform make
 brew "cmake"
 # Like neofetch, but much faster because written mostly in C
@@ -190,6 +192,8 @@ cask "gcloud-cli"
 cask "ghostty"
 # Web browser
 cask "google-chrome@canary"
+# AI-powered notepad for meetings
+cask "granola"
 # Game launcher
 cask "heroic"
 # Multi-platform web browser
@@ -210,8 +214,6 @@ cask "spotify"
 cask "vlc"
 # Desktop client for Webull Financial LLC
 cask "webull"
-# Wine wrapper built with SwiftUI
-cask "whisky"
 # Connect to Windows
 cask "windows-app"
 # Multiplayer code editor
