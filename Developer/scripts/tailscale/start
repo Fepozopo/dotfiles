@@ -4,3 +4,4 @@
 # Starts the Tailscale server and configures it to run as a background service
 brew services start tailscale
 tailscale up
+tailscale status

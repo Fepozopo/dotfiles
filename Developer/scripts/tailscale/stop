@@ -1,5 +1,6 @@
 #!/bin/bash
 
 # Stops the Tailscale server
-ts down
+tailscale down
 brew services stop tailscale
+tailscale status
