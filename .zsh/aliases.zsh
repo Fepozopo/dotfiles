@@ -8,6 +8,7 @@ alias dfpom="/usr/bin/git --git-dir=$HOME/.dotfiles --work-tree=$HOME push origi
 # General aliases
 alias src="source ~/.zshrc"
 alias pgx="pgrep -x"
+alias ts="tailscale"
 
 # Copy AGENTS.md to various locations
 function cpagts() {

@@ -41,8 +41,10 @@ SCR_COMPS=(
   brew/maintain
   brew/restore
   dotfiles/setup
-  psql/start
-  psql/stop
+  postgresql/start
+  postgresql/stop
+  tailscale/start
+  tailscale/stop
 )
 function _scr() {
   # Provide the static completions defined above
